@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75264070538",
+    "project_id": "uogmap1",
+    "storage_bucket": "uogmap1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75264070538:android:2a9f34b7c27ffe1bdbee73",
+        "android_client_info": {
+          "package_name": "com.campany.uogmap1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV38NOpRZoFEr45t_i84PGNcB8R1HzUCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
